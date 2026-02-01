@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  # FastAPI Backend
+  api:
+    build: .
+    container_name: report-generator-api
+    ports:
+      - "8000:8000"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - REDIS_URL=redis://redis:6379/0
+      - REPORTS_OUTPUT_DIR=/app/generated_reports
+    volumes:
+      - ./generated_reports:/app/generated_reports
+      - ./sample_data:/app/sample_data
+    depends_on:
+      - redis
+    restart: unless-stopped
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+  # Streamlit UI
+  ui:
+    build: .
+    container_name: report-generator-ui
+    ports:
+      - "8501:8501"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - REPORTS_OUTPUT_DIR=/app/generated_reports
+    volumes:
+      - ./generated_reports:/app/generated_reports
+      - ./sample_data:/app/sample_data
+    restart: unless-stopped
+    command: streamlit run streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+
+  # Redis for scheduling
+  redis:
+    image: redis:7-alpine
+    container_name: report-generator-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+volumes:
+  redis_data:

@@ -1,0 +1,81 @@
+date,region,product,category,sales,quantity,customer_id,profit
+2026-01-01,West,Laptop,Electronics,1299.99,2,C001,259.99
+2026-01-01,East,Headphones,Electronics,149.99,5,C002,44.99
+2026-01-01,North,Desk Chair,Furniture,399.99,1,C003,119.99
+2026-01-02,West,Monitor,Electronics,449.99,3,C004,89.99
+2026-01-02,South,Keyboard,Electronics,79.99,8,C005,31.99
+2026-01-02,East,Laptop,Electronics,1499.99,1,C006,299.99
+2026-01-03,North,Mouse,Electronics,29.99,15,C007,14.99
+2026-01-03,West,Standing Desk,Furniture,699.99,2,C008,209.99
+2026-01-03,South,Webcam,Electronics,89.99,4,C009,26.99
+2026-01-04,East,Desk Lamp,Furniture,49.99,6,C010,19.99
+2026-01-04,West,Laptop,Electronics,1199.99,2,C001,239.99
+2026-01-04,North,Headphones,Electronics,199.99,3,C011,59.99
+2026-01-05,South,Monitor,Electronics,349.99,4,C012,69.99
+2026-01-05,East,Keyboard,Electronics,129.99,10,C013,51.99
+2026-01-05,West,Office Chair,Furniture,549.99,2,C014,164.99
+2026-01-06,North,Laptop,Electronics,1599.99,1,C015,319.99
+2026-01-06,South,Mouse,Electronics,49.99,12,C016,24.99
+2026-01-06,West,Desk,Furniture,449.99,3,C017,134.99
+2026-01-07,East,Webcam,Electronics,129.99,5,C018,38.99
+2026-01-07,North,Headphones,Electronics,249.99,2,C019,74.99
+2026-01-08,West,Laptop,Electronics,1399.99,3,C020,279.99
+2026-01-08,South,Monitor,Electronics,499.99,2,C021,99.99
+2026-01-08,East,Standing Desk,Furniture,799.99,1,C022,239.99
+2026-01-09,North,Keyboard,Electronics,99.99,7,C023,39.99
+2026-01-09,West,Desk Chair,Furniture,349.99,4,C024,104.99
+2026-01-09,South,Mouse,Electronics,39.99,20,C025,19.99
+2026-01-10,East,Laptop,Electronics,1249.99,2,C026,249.99
+2026-01-10,North,Webcam,Electronics,149.99,3,C027,44.99
+2026-01-10,West,Headphones,Electronics,179.99,6,C028,53.99
+2026-01-11,South,Desk,Furniture,399.99,2,C029,119.99
+2026-01-11,East,Monitor,Electronics,549.99,3,C030,109.99
+2026-01-11,West,Keyboard,Electronics,149.99,5,C001,59.99
+2026-01-12,North,Laptop,Electronics,1699.99,1,C031,339.99
+2026-01-12,South,Office Chair,Furniture,449.99,3,C032,134.99
+2026-01-12,East,Mouse,Electronics,59.99,10,C033,29.99
+2026-01-13,West,Standing Desk,Furniture,899.99,2,C034,269.99
+2026-01-13,North,Headphones,Electronics,299.99,4,C035,89.99
+2026-01-13,South,Webcam,Electronics,99.99,6,C036,29.99
+2026-01-14,East,Laptop,Electronics,1349.99,2,C037,269.99
+2026-01-14,West,Monitor,Electronics,599.99,2,C038,119.99
+2026-01-14,North,Desk Chair,Furniture,499.99,2,C039,149.99
+2026-01-15,South,Keyboard,Electronics,109.99,8,C040,43.99
+2026-01-15,East,Mouse,Electronics,44.99,15,C041,22.49
+2026-01-15,West,Desk,Furniture,549.99,1,C042,164.99
+2026-01-16,North,Laptop,Electronics,1449.99,2,C043,289.99
+2026-01-16,South,Headphones,Electronics,229.99,5,C044,68.99
+2026-01-16,East,Standing Desk,Furniture,749.99,2,C045,224.99
+2026-01-17,West,Webcam,Electronics,169.99,3,C046,50.99
+2026-01-17,North,Monitor,Electronics,479.99,4,C047,95.99
+2026-01-17,South,Office Chair,Furniture,399.99,2,C048,119.99
+2026-01-18,East,Keyboard,Electronics,89.99,12,C049,35.99
+2026-01-18,West,Laptop,Electronics,1549.99,2,C050,309.99
+2026-01-18,North,Mouse,Electronics,34.99,18,C051,17.49
+2026-01-19,South,Desk Chair,Furniture,449.99,3,C052,134.99
+2026-01-19,East,Headphones,Electronics,269.99,4,C053,80.99
+2026-01-19,West,Monitor,Electronics,429.99,3,C054,85.99
+2026-01-20,North,Webcam,Electronics,119.99,5,C055,35.99
+2026-01-20,South,Laptop,Electronics,1299.99,2,C056,259.99
+2026-01-20,East,Desk,Furniture,499.99,2,C057,149.99
+2026-01-21,West,Keyboard,Electronics,139.99,6,C058,55.99
+2026-01-21,North,Standing Desk,Furniture,849.99,1,C059,254.99
+2026-01-21,South,Mouse,Electronics,54.99,14,C060,27.49
+2026-01-22,East,Laptop,Electronics,1599.99,1,C061,319.99
+2026-01-22,West,Office Chair,Furniture,599.99,2,C062,179.99
+2026-01-22,North,Headphones,Electronics,319.99,3,C063,95.99
+2026-01-23,South,Monitor,Electronics,379.99,5,C064,75.99
+2026-01-23,East,Desk Chair,Furniture,379.99,2,C065,113.99
+2026-01-23,West,Webcam,Electronics,139.99,4,C066,41.99
+2026-01-24,North,Laptop,Electronics,1249.99,3,C067,249.99
+2026-01-24,South,Keyboard,Electronics,119.99,9,C068,47.99
+2026-01-24,East,Mouse,Electronics,64.99,11,C069,32.49
+2026-01-25,West,Desk,Furniture,599.99,2,C070,179.99
+2026-01-25,North,Monitor,Electronics,529.99,2,C071,105.99
+2026-01-25,South,Headphones,Electronics,189.99,6,C072,56.99
+2026-01-26,East,Standing Desk,Furniture,699.99,3,C073,209.99
+2026-01-26,West,Laptop,Electronics,1449.99,2,C074,289.99
+2026-01-26,North,Office Chair,Furniture,479.99,2,C075,143.99
+2026-01-27,South,Webcam,Electronics,109.99,7,C076,32.99
+2026-01-27,East,Keyboard,Electronics,159.99,5,C077,63.99
+2026-01-27,West,Mouse,Electronics,69.99,13,C078,34.99
